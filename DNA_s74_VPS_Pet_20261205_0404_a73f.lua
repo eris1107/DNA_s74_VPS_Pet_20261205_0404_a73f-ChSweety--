@@ -1086,6 +1086,7 @@ local MUTATIONS = {
     "Arctic Frost",
     "Aurora",
     "Binary",
+    "Birthday",
     "Bloodmoon",
     "Color Burn",
     "Corrupt",
